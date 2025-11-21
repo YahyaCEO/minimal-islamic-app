@@ -1,0 +1,32 @@
+{
+  "name": "Minimal Islamic",
+  "short_name": "Minimal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tasbeeh Counter",
+      "short_name": "Counter",
+      "description": "Open the Tasbeeh Counter",
+      "url": "./index.html?screen=tasbeeh",
+      "icons": [{ "src": "icon.png", "sizes": "512x512" }]
+    },
+    {
+      "name": "Daily Quotes",
+      "short_name": "Quotes",
+      "description": "Read Islamic Quotes",
+      "url": "./index.html?screen=quotes",
+      "icons": [{ "src": "icon.png", "sizes": "512x512" }]
+    }
+  ]
+}
